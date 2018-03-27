@@ -1,0 +1,36 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP Barrel_Jack
+D DC Barrel Jack
+K DC power barrel jack connector
+F ~
+$ENDCMP
+#
+$CMP CONN_02X08
+D Connector, double row, 02x08
+K connector
+$ENDCMP
+#
+$CMP CONN_02X08_SEQ
+D Connector, double row, 02x08
+K connector
+$ENDCMP
+#
+$CMP Jack-DC
+D DC Barrel Jack
+K DC power barrel jack connector
+F ~
+$ENDCMP
+#
+$CMP Link_02x01
+D Generic connector, double row, 02x01, this symbol is compatible with counter-clockwise, top-bottom and odd-even numbering schemes.
+K connector
+F ~
+$ENDCMP
+#
+$CMP Oscillator
+D DIP-8 Oscillator Module
+K quartz ceramic resonator oscillator
+$ENDCMP
+#
+#End Doc Library
