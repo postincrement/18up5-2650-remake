@@ -1,6 +1,5 @@
 EESchema Schematic File Version 2
 LIBS:2650
-LIBS:18up5-rescue
 LIBS:power
 LIBS:device
 LIBS:switches

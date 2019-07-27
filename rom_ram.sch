@@ -1,6 +1,5 @@
 EESchema Schematic File Version 2
 LIBS:2650
-LIBS:18up5-rescue
 LIBS:power
 LIBS:device
 LIBS:switches
@@ -50,12 +49,12 @@ $EndDescr
 $Comp
 L Conn_01x08 P5
 U 1 1 588B2B5A
-P 7250 3350
-F 0 "P5" H 7250 3800 50  0000 C CNN
-F 1 "CONN_DATA" V 7350 3350 50  0000 C CNN
-F 2 "Pin_Headers:Pin_Header_Straight_1x08_Pitch2.54mm" H 7250 3350 50  0001 C CNN
-F 3 "" H 7250 3350 50  0000 C CNN
-	1    7250 3350
+P 7250 3300
+F 0 "P5" H 7250 3750 50  0000 C CNN
+F 1 "CONN_DATA" V 7350 3300 50  0000 C CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x08_Pitch2.54mm" H 7250 3300 50  0001 C CNN
+F 3 "" H 7250 3300 50  0000 C CNN
+	1    7250 3300
 	1    0    0    -1  
 $EndComp
 Text HLabel 6950 2200 2    50   Input ~ 0
