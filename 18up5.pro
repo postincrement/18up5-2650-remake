@@ -1,4 +1,4 @@
-update=27/03/2018 8:51:09 PM
+update=28/07/2019 12:21:40 AM
 version=1
 last_client=kicad
 [general]
@@ -65,3 +65,4 @@ LibName31=opto
 LibName32=atmel
 LibName33=contrib
 LibName34=valves
+LibName35=29ee010
